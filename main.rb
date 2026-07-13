@@ -2,7 +2,7 @@
 
 require_relative 'consonants/const'
 require_relative 'vowels/const'
-require_relative 'syllable-structure/syll-struct'
+require_relative 'syllable_structure/syll_struct'
 require_relative 'generator/generate'
 
 print "Generate words!\n"
